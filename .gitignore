@@ -1,0 +1,24 @@
+# macOS local metadata
+.DS_Store
+
+# Python/cache artifacts that may appear during reproductions
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtual environments and notebooks checkpoints
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Large/local experiment outputs should be added intentionally
+data/
+datasets/
+checkpoints/
+outputs/
+runs/
+wandb/
+
